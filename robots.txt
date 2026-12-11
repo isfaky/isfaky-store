@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap line with your real URL after deploying, e.g.:
+# Sitemap: https://isfaky-store.pages.dev/sitemap.xml

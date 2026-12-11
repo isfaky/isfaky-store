@@ -1,0 +1,5 @@
+backup-v1/
+.DS_Store
+Thumbs.db
+*.zip
+node_modules/
