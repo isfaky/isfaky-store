@@ -40,6 +40,7 @@
       <li><button data-nav-filter="pc">💻 &nbsp;PC Software</button></li>
       <li><button data-nav-filter="games">🎮 &nbsp;Games</button></li>
       <li><button data-nav-filter="tools">✦ &nbsp;Online Tools</button></li>
+      <li><button data-nav-filter="movies">🎬 &nbsp;Movies &amp; TV</button></li>
     </ul>
     <p class="drawer-note">Every download button opens the official developer website. ISFAKY STORE does not host app files.</p>
   </nav>
@@ -61,6 +62,10 @@
       <button class="quick-item" data-quick="pc"><span class="quick-icon blue">💻</span><small>PC Software</small></button>
       <button class="quick-item" data-quick="games"><span class="quick-icon orange">🎮</span><small>Games</small></button>
       <button class="quick-item" data-quick="tools"><span class="quick-icon violet">✦</span><small>Online Tools</small></button>
+    </nav>
+    <nav class="quick-nav quick-nav-movies" aria-label="More categories">
+      <button class="quick-item" data-quick="movies"><span class="quick-icon red">🎬</span><small>Movies &amp; TV</small></button>
+      <button class="quick-item" data-quick="all"><span class="quick-icon grey">▦</span><small>See All</small></button>
     </nav>
 
     <div class="promo">
@@ -89,6 +94,12 @@
       <div class="horizontal-list product-list" id="pcList"></div>
     </section>
 
+    <!-- Movies & TV shelf (legal free streaming sites only) -->
+    <section class="shelf" id="movies-tv">
+      <div class="section-title"><h2>Movies &amp; TV</h2><p>Stream free, legally</p></div>
+      <div class="horizontal-list product-list" id="moviesList"></div>
+    </section>
+
     <section class="shelf all-shelf" id="all-items">
       <div class="section-title"><div><h2>Explore All</h2><p id="resultCount"></p></div></div>
       <div class="filter-tabs" role="tablist" aria-label="Filter by category">
@@ -97,6 +108,7 @@
         <button class="filter-tab" data-list-filter="pc">PC Software</button>
         <button class="filter-tab" data-list-filter="games">Games</button>
         <button class="filter-tab" data-list-filter="tools">Online Tools</button>
+        <button class="filter-tab" data-list-filter="movies">Movies &amp; TV</button>
       </div>
       <div class="all-grid" id="allGrid"></div>
       <p class="no-results" id="noResults" hidden>No results found. Try a different search or category.</p>
@@ -109,6 +121,9 @@
     <span class="footer-note">All downloads go to official developer websites.</span>
   </footer>
 
+  <!-- Ad slot placeholder: invisible until a real AdSense unit is pasted in (see comment at bottom). -->
+  <div class="ad-slot" id="adSlotTop" aria-hidden="true"></div>
+
   <div class="detail-backdrop" id="detailBackdrop" hidden>
     <section class="detail-box" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
       <button class="detail-close" id="detailClose" aria-label="Close details">×</button>
@@ -116,7 +131,15 @@
     </section>
   </div>
 
+  <!--
+    AD SLOT — AdSense-ready.
+    To activate real ads: replace the whole <div class="ad-slot"> block below with
+    your AdSense <script> + <ins> ad unit code from adsense.google.com (free account).
+    Do NOT paste placeholder IDs — only your own real publisher ID.
+  -->
   <script src="apps-data.js"></script>
   <script src="script.js"></script>
+  <!-- AD SLOT BOTTOM: replace with your real AdSense code after approval. Keep empty until then. -->
+  <div class="ad-slot active" id="adSlotBottom"></div>
 </body>
 </html>

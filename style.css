@@ -167,3 +167,11 @@ footer a{color:#626970}
 }
 @media(min-width:1024px){.all-grid{grid-template-columns:repeat(6,1fr)}.hero-art{height:360px}}
 :focus-visible{outline:2px solid var(--green-dark);outline-offset:2px}
+
+/* Movies & TV additions */
+.red{background:linear-gradient(145deg,#ff7a7a,#d42b2b);border-radius:50%}
+.grey{background:linear-gradient(145deg,#9aa3ab,#5b6672);border-radius:12px}
+.art-dark{background:linear-gradient(145deg,#4a5568,#1a202c);color:#fff}
+.quick-nav-movies{grid-template-columns:repeat(2,1fr)}
+.ad-slot{display:none}
+.ad-slot.active{display:block;min-height:90px;margin:14px 16px;text-align:center}

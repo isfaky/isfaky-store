@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var APPS = window.ISFAKY_APPS || [];
-  var CATS = { android: "Android Apps", pc: "PC Software", games: "Games", tools: "Online Tools" };
+  var CATS = { android: "Android Apps", pc: "PC Software", games: "Games", tools: "Online Tools", movies: "Movies & TV" };
   var HERO_TONES = ["tone-warm", "tone-green", "tone-dark", "tone-blue", "tone-purple"];
 
   var esc = function (s) {
@@ -91,6 +91,7 @@
     fillRow("gamesList", APPS.filter(function (a) { return a.category === "games"; }), true);
     fillRow("appsList", APPS.filter(function (a) { return a.category === "android"; }), true);
     fillRow("pcList", APPS.filter(function (a) { return a.category === "pc"; }), false);
+    fillRow("moviesList", APPS.filter(function (a) { return a.category === "movies"; }), false);
   }
 
   /* ---------- Explore grid: search + filter ---------- */

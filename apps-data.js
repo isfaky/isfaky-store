@@ -70,5 +70,25 @@ window.ISFAKY_APPS = [
     url:"https://tinypng.com/" },
   { id:"canva", name:"Canva", developer:"Canva", category:"tools", platform:"Web / Android / PC", icon:"✦", art:"art-purple", popular:true,
     description:"Design graphics, presentations, posters and social posts with templates.",
-    url:"https://www.canva.com/" }
+    url:"https://www.canva.com/" },
+
+  // ---------- Movies & TV (free legal streaming sites only) ----------
+  { id:"toffee", name:"Toffee", developer:"Banglalink", category:"movies", platform:"Web / Android / PC", icon:"📱", art:"art-green",
+    description:"Bangladeshi movies, dramas and live TV — official Banglalink streaming service.",
+    url:"https://www.toffee.com.bd/" },
+  { id:"bongo", name:"Bongo", developer:"Bongo", category:"movies", platform:"Web / Android / PC", icon:"🎬", art:"art-purple",
+    description:"Bangla movies, dramas and TV shows — official Bongo streaming platform.",
+    url:"https://bongosamaj.com/bd/en/home" },
+  { id:"hoichoi", name:"Hoichoi", developer:"Hoichoi", category:"movies", platform:"Web / Android / PC", icon:"📽", art:"art-red",
+    description:"Bangla movies and originals — free episodes available on the official app/site.",
+    url:"https://hoichoi.tv/" },
+  { id:"tubi", name:"Tubi", developer:"Fox Corporation", category:"movies", platform:"Web / Android / PC", icon:"🍿", art:"art-blue",
+    description:"Free movies and TV shows from Hollywood and around the world.",
+    url:"https://tubitv.com/" },
+  { id:"pluto-tv", name:"Pluto TV", developer:"Paramount", category:"movies", platform:"Web / Android / PC", icon:"📺", art:"art-dark",
+    description:"Free live TV channels and on-demand movies from official sources.",
+    url:"https://pluto.tv/" },
+  { id:"youtube", name:"YouTube Movies", developer:"Google", category:"movies", platform:"Web / Android / PC", icon:"▶", art:"art-fire",
+    description:"Official free movies and TV shows — watch legally on YouTube.",
+    url:"https://www.youtube.com/movies" }
 ];
