@@ -1,0 +1,32 @@
+KI KORBA - SOHOJ PODDHOTI (BANGLA)
+====================================
+
+Tumi bolso click korle kichu hoy na.
+Ager file-e vul chilo, ami thik kore dilam.
+
+EKHON 2 TA KAJ KORO:
+
+1) Prothome GitHub e khali repo banao
+   Ei link e click koro: https://github.com/new?name=isfaky-store
+   - Repository name e "isfaky-store" likha thakbe kina dekho
+   - Public select koro
+   - Niche "Create repository" button chap dao
+   - HOYE GELE AR KICHU KORBA NA, UPLOAD KORBA NA
+
+2) Tarpor ei folder-e PUSH-START.bat double-click koro
+   Folder: ISFAKY-STORE
+   File: PUSH-START.bat  (notun file, upore dilam)
+   - Black window khulbe, khola thakbe
+   - Jodi bole login koro, browser e GitHub login koro (tumi already login acho)
+   - Sheshe "SUCCESS" likha dekhba
+
+3) Tarpor Cloudflare
+   dash.cloudflare.com -> Create app -> Pages -> Connect to Git
+   -> isfaky-store -> Branch: main -> Deploy
+   Site hobe: isfaky-store.pages.dev
+
+Jodi step 1 na koro, step 2 te PUSH FAIL dekhabe - etai ager problem chilo.
+
+Jodi PUSH-START.bat click korar por o kichu na hoy:
+   - File er upor right-click -> Run as administrator try koro
+   - Tarpor amake screenshot dao, ami dekhbo ki error asche
