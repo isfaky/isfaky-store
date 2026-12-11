@@ -1,0 +1,63 @@
+ISFAKY STORE — DEPLOY GUIDE (GitHub -> Cloudflare Pages, 100% FREE)
+=====================================================================
+Do NOT pay for anything. Do NOT enter card details. If any screen asks
+for payment/billing, stop and close it — you picked a paid option.
+The repo is already prepared and committed on your PC. You only do
+the login steps below (never share passwords/codes with anyone).
+
+STEP A — Create the GitHub repository (2 min, you log in)
+1. Open https://github.com and sign in (or create a free account).
+2. Click the "+" top-right -> "New repository".
+3. Repository name: isfaky-store    Visibility: Public
+   Leave README/.gitignore unchecked (we already have them).
+   Click "Create repository".
+4. On the new page click "uploading an existing file".
+5. Open your folder ISFAKY-STORE on this PC and select ALL files and
+   folders EXCEPT:  backup-v1/  and the hidden .git folder.
+   (Upload: .gitignore, README.md, README.txt, _headers, apps-data.js,
+    favicon.svg, index.html, robots.txt, script.js, sitemap.xml,
+    style.css)  ->  Commit changes.
+   Tip: easier alternative — in the ISFAKY-STORE folder, install
+   GitHub Desktop (https://desktop.github.com), choose
+   "Add Local Repository", pick this folder, then Publish.
+   That pushes the commit I already made, .gitignore included.
+
+STEP B — Connect Cloudflare Pages (3 min, you log in)
+1. Open https://pages.cloudflare.com -> "Sign up" / log in FREE.
+   Choose "Sign up with GitHub" if offered (fastest).
+2. "Create a project" -> "Connect to Git" -> select isfaky-store.
+   Approve the Cloudflare GitHub App when asked.
+3. Build settings — EXACTLY these values:
+   Project name:        isfaky-store
+   Production branch:   main
+   Framework preset:    None
+   Build command:       (leave EMPTY)
+   Build output dir:    (leave EMPTY / root)
+   Environment vars:    none needed — leave empty.
+4. Click "Save and Deploy". Wait ~1-2 minutes.
+
+STEP C — Your free address + verify
+1. Cloudflare shows your site, e.g. https://isfaky-store.pages.dev
+   (if "isfaky-store" is taken, Cloudflare tells you at project
+   creation — use: isfaky-store-online, isfaky-versity... any free
+   variant with ISFAKY in it. No domain purchase needed.)
+2. Open it on your phone: check header menu, search "vlc",
+   category tabs, hero dots, a detail popup, and one
+   "Visit Official Website" button. HTTPS is automatic.
+3. Tell me the URL and I will verify the live site for you.
+
+STEP D — Automatic deployment (already configured by Step B)
+Edit a file -> commit/push to GitHub branch main -> Cloudflare
+rebuilds and republishes in ~1 minute. No further action ever.
+
+FREE PLAN LIMITS (Cloudflare Pages, current)
+500 builds/month · 20,000 files/project · 25 MiB per file ·
+1 concurrent build. This site uses ~52 KB and 11 files.
+"Free" = the provider's current free tier, not a lifetime
+guarantee — the GitHub repo is your permanent backup/source.
+
+AFTER DEPLOYING (2 tiny edits, optional polish)
+In robots.txt and sitemap.xml, replace isfaky-store.pages.dev with
+your real URL if it differs, then push — site auto-updates.
+
+Done. No paid plan, no domain, no card anywhere in these steps.
